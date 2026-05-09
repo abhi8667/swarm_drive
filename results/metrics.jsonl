@@ -1,0 +1,546 @@
+{"episode": 1, "steps": 50, "collision": true, "total_reward_agent_1": -238.17863600000047, "total_reward_agent_2": -19.02986000000124, "mean_reward": -128.60424800000087, "final_gap_error_agent_1": -35.34414999999984, "final_gap_error_agent_2": -2.3391000000001654, "mean_jerk": 0.46440000000000003, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.42868082666666957}
+{"episode": 2, "steps": 48, "collision": true, "total_reward_agent_1": -241.97654400000073, "total_reward_agent_2": -35.50821000000056, "mean_reward": -138.74237700000066, "final_gap_error_agent_1": -36.83399999999978, "final_gap_error_agent_2": -4.755300000000176, "mean_jerk": 0.63, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.4624745900000022}
+{"episode": 1, "steps": 50, "collision": true, "total_reward_agent_1": -238.17863600000047, "total_reward_agent_2": -19.02986000000124, "mean_reward": -128.60424800000087, "final_gap_error_agent_1": -35.34414999999984, "final_gap_error_agent_2": -2.3391000000001654, "mean_jerk": 0.46440000000000003, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.42868082666666957}
+{"episode": 2, "steps": 48, "collision": true, "total_reward_agent_1": -241.97654400000073, "total_reward_agent_2": -35.50821000000056, "mean_reward": -138.74237700000066, "final_gap_error_agent_1": -36.83399999999978, "final_gap_error_agent_2": -4.755300000000176, "mean_jerk": 0.63, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.4624745900000022}
+{"event": "grpo_update", "episode": 2, "native_grpo": true, "mode": "grpo_native", "sample_count": 0, "group_size": 2}
+{"episode": 3, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 34, "parse_failure_rate": 0.29310344827586204, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"episode": 4, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 34, "parse_failure_rate": 0.29310344827586204, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"episode": 1, "steps": 50, "collision": true, "total_reward_agent_1": -238.17863600000047, "total_reward_agent_2": -19.02986000000124, "mean_reward": -128.60424800000087, "final_gap_error_agent_1": -35.34414999999984, "final_gap_error_agent_2": -2.3391000000001654, "mean_jerk": 0.46440000000000003, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.42868082666666957}
+{"episode": 2, "steps": 48, "collision": true, "total_reward_agent_1": -241.97654400000073, "total_reward_agent_2": -35.50821000000056, "mean_reward": -138.74237700000066, "final_gap_error_agent_1": -36.83399999999978, "final_gap_error_agent_2": -4.755300000000176, "mean_jerk": 0.63, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.4624745900000022}
+{"episode": 3, "steps": 51, "collision": true, "total_reward_agent_1": -231.7901860000014, "total_reward_agent_2": -6.08589400000042, "mean_reward": -118.93804000000091, "final_gap_error_agent_1": -34.53945000000028, "final_gap_error_agent_2": -0.9246000000000407, "mean_jerk": 0.3711764705882354, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.39646013333333635}
+{"episode": 4, "steps": 53, "collision": true, "total_reward_agent_1": -235.23219800000123, "total_reward_agent_2": -13.776472000002228, "mean_reward": -124.50433500000173, "final_gap_error_agent_1": -34.53025000000011, "final_gap_error_agent_2": -2.326200000000199, "mean_jerk": 0.3079245283018868, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.41501445000000575}
+{"event": "evaluation", "episode": 4, "collision_rate": 1.0, "mean_episode_reward": -136.41737000000035, "mean_gap_error_final": 19.841650000000076, "mean_jerk": 0.2076923076923077, "parse_failure_rate": 0.0}
+{"episode": 5, "steps": 50, "collision": true, "total_reward_agent_1": -243.49103000000082, "total_reward_agent_2": -33.23789799999827, "mean_reward": -138.36446399999954, "final_gap_error_agent_1": -36.407650000000196, "final_gap_error_agent_2": -4.29914999999977, "mean_jerk": 0.5066999999999999, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.4612148799999985}
+{"episode": 6, "steps": 50, "collision": true, "total_reward_agent_1": -239.6554759999998, "total_reward_agent_2": -15.708882000004433, "mean_reward": -127.68217900000211, "final_gap_error_agent_1": -36.039549999999714, "final_gap_error_agent_2": -1.0497000000007546, "mean_jerk": 0.44880000000000003, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.42560726333334037}
+{"event": "grpo_update", "episode": 6, "native_grpo": true, "mode": "grpo_native", "sample_count": 0, "group_size": 2}
+{"episode": 7, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 27, "parse_failure_rate": 0.23275862068965517, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"episode": 8, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 31, "parse_failure_rate": 0.2672413793103448, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"event": "parse_failure", "timestep": 0, "agent_id": 1, "raw_action": "I am malformed output", "resolution": "default_coast"}
+{"event": "constraint_violation", "timestep": 0, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: 0.30\nbrake_pedal: 0.70", "resolution": "set_accel_to_zero_keep_brake"}
+{"event": "evaluation", "episode": 8, "collision_rate": 1.0, "mean_episode_reward": -97.29586000000022, "mean_gap_error_final": 15.148000000000053, "mean_jerk": 0.0, "parse_failure_rate": 0.29224137931034483}
+{"episode": 9, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 30, "parse_failure_rate": 0.25862068965517243, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"episode": 10, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 27, "parse_failure_rate": 0.23275862068965517, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"episode": 11, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 29, "parse_failure_rate": 0.25, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"episode": 12, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 30, "parse_failure_rate": 0.25862068965517243, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"event": "grpo_update", "episode": 12, "native_grpo": true, "mode": "grpo_native", "sample_count": 0, "group_size": 2}
+{"event": "evaluation", "episode": 12, "collision_rate": 1.0, "mean_episode_reward": -97.29586000000022, "mean_gap_error_final": 15.148000000000053, "mean_jerk": 0.0, "parse_failure_rate": 0.225}
+{"episode": 13, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 26, "parse_failure_rate": 0.22413793103448276, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"episode": 14, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 19, "parse_failure_rate": 0.16379310344827586, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"episode": 15, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 26, "parse_failure_rate": 0.22413793103448276, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"episode": 16, "steps": 58, "collision": true, "total_reward_agent_1": -220.69172000000043, "total_reward_agent_2": 26.099999999999973, "mean_reward": -97.29586000000023, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 24, "parse_failure_rate": 0.20689655172413793, "event": "episode_end", "proxy_loss": 0.32431953333333413}
+{"event": "evaluation", "episode": 16, "collision_rate": 1.0, "mean_episode_reward": -97.29586000000022, "mean_gap_error_final": 15.148000000000053, "mean_jerk": 0.0, "parse_failure_rate": 0.22586206896551725}
+{"event": "parse_failure", "timestep": 0, "agent_id": 1, "raw_action": "I am malformed output", "resolution": "default_coast"}
+{"event": "constraint_violation", "timestep": 0, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: 0.30\nbrake_pedal: 0.70", "resolution": "set_accel_to_zero_keep_brake"}
+{"event": "parse_failure", "timestep": 0, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 0, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 15, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 15, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 16, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 16, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 17, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 17, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 18, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 18, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 19, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 19, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 20, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.85", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 20, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 21, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 21, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 22, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.85", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 22, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 23, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 23, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 24, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 24, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 25, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 25, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 26, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 26, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 27, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 27, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 28, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 28, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 29, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 29, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 30, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 30, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 31, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 31, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 32, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 32, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 33, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 33, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 34, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 34, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 35, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 35, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 36, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 36, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 37, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 37, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 38, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 38, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 39, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 39, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 40, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 40, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 41, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 41, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 42, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 42, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 43, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 43, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 44, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 44, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 45, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 45, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 46, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 46, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 47, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 47, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 48, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 48, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 49, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 49, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 50, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 50, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 51, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 51, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 52, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 52, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 53, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 53, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 54, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 54, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 55, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 55, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 56, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 56, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 57, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 57, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"episode": 1, "steps": 58, "collision": true, "total_reward_agent_1": -228.02328606219777, "total_reward_agent_2": 26.099999999999973, "mean_reward": -100.9616430310989, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.336538810103663}
+{"event": "parse_failure", "timestep": 0, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 0, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"episode": 2, "steps": 15, "collision": true, "total_reward_agent_1": -160.0, "total_reward_agent_2": -239.98000000000002, "mean_reward": -199.99, "final_gap_error_agent_1": 73.5, "final_gap_error_agent_2": -34.5, "mean_jerk": 0.0, "parse_failures": 3, "parse_failure_rate": 0.1, "event": "episode_end", "proxy_loss": 0.6666333333333334}
+{"event": "parse_failure", "timestep": 0, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 0, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 15, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 15, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 16, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 16, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 17, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 17, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 18, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 18, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 19, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 19, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 20, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 20, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 21, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 21, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 22, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 22, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 23, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 23, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 24, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 24, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 25, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 25, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 26, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 26, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 27, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 27, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 28, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 28, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 29, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 29, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 30, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 30, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 31, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 31, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 32, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 32, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 33, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 33, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 34, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 34, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 35, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 35, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 36, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 36, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 37, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 37, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 38, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 38, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 39, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 39, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 40, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 40, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 41, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 41, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 42, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 42, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 43, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 43, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 44, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 44, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 45, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 45, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 46, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 46, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 47, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 47, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 48, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 48, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 49, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 49, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 50, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 50, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 51, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 51, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 52, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 52, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 53, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 53, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 54, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 54, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 55, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 55, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 56, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 56, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 57, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 57, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 58, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 58, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 59, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 59, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 60, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 60, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 61, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 61, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 62, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 62, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 63, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 64, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 64, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 65, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 65, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 66, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 66, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 67, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 67, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 68, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 68, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 69, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 69, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 70, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 70, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 71, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 71, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 72, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 72, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 73, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 73, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 74, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 75, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 75, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 76, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 77, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 77, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 78, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 78, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 79, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 79, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 80, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 80, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 81, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 81, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 82, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 82, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 83, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 83, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 84, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 84, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 85, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 85, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 86, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 86, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 87, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 87, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"episode": 3, "steps": 88, "collision": false, "total_reward_agent_1": 15.599999999999966, "total_reward_agent_2": -135.2, "mean_reward": -59.80000000000001, "final_gap_error_agent_1": -0.0441416772773664, "final_gap_error_agent_2": -4.281596163169752, "mean_jerk": 0.0, "parse_failures": 0, "parse_failure_rate": 0.0, "event": "episode_end", "proxy_loss": 0.19933333333333336}
+{"event": "parse_failure", "timestep": 0, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 0, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 15, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 15, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 16, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 16, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 17, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 17, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 18, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 18, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 19, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 19, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 20, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 20, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 21, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 21, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 22, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 22, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 23, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 23, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 24, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 24, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 25, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 25, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 26, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 26, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 27, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 27, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 28, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 28, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 29, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 29, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 30, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 30, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 31, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 31, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 32, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 32, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 33, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 33, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 34, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 34, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 35, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 35, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 36, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 36, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 37, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 37, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 38, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 38, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 39, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 40, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 40, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 41, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 41, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 42, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 42, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 43, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 43, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 44, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 44, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 45, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 45, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 46, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 46, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 47, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 47, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 48, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 48, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 49, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 49, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 50, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 50, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 51, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 51, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 52, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 52, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 53, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 53, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 54, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 54, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 55, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 55, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 56, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 56, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 57, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 57, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"episode": 4, "steps": 58, "collision": true, "total_reward_agent_1": -228.02328606219777, "total_reward_agent_2": 26.099999999999973, "mean_reward": -100.9616430310989, "final_gap_error_agent_1": -30.296000000000106, "final_gap_error_agent_2": 0.0, "mean_jerk": 0.0, "parse_failures": 1, "parse_failure_rate": 0.008620689655172414, "event": "episode_end", "proxy_loss": 0.336538810103663}
+{"event": "parse_failure", "timestep": 0, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 0, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: brake_pedal: 0.00", "resolution": "default_coast"}
+{"episode": 5, "steps": 15, "collision": true, "total_reward_agent_1": -160.0, "total_reward_agent_2": -239.98000000000002, "mean_reward": -199.99, "final_gap_error_agent_1": 73.5, "final_gap_error_agent_2": -34.5, "mean_jerk": 0.0, "parse_failures": 1, "parse_failure_rate": 0.03333333333333333, "event": "episode_end", "proxy_loss": 0.6666333333333334}
+{"event": "parse_failure", "timestep": 0, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 2", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 0, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 1, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 2", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 2, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 2", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 3, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 4, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 5, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 6, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 7, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 8, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 9, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 10, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 11, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 12, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 13, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 14, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 15, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 15, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 16, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 16, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 17, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 17, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 18, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 18, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 19, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 19, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 20, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 20, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay\ntarget_lane: 1", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 21, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 21, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 22, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 22, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 23, "agent_id": 1, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
+{"event": "parse_failure", "timestep": 23, "agent_id": 2, "raw_action": "ACTION:\naccel_pedal: accel_pedal: 0.00\nbrake_pedal: 0.00\nlane_change: stay", "resolution": "default_coast"}
